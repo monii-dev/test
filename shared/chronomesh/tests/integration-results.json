@@ -1,0 +1,54 @@
+[
+  {
+    "test": "2인 입장 및 승인 후 연결 (모의 RTC)",
+    "result": "PASS"
+  },
+  {
+    "test": "3인 승인 및 Full Mesh 3쌍 (모의 RTC)",
+    "result": "PASS"
+  },
+  {
+    "test": "브로커 데이터에 비밀 방 코드와 RTC 평문 없음",
+    "result": "PASS"
+  },
+  {
+    "test": "공통 시간 동기화 샘플 수집",
+    "result": "PASS"
+  },
+  {
+    "test": "게임 시작, 모든 브로커 연결 종료",
+    "result": "PASS"
+  },
+  {
+    "test": "브로커 종료 후 게임 데이터 직접 전달",
+    "result": "PASS"
+  },
+  {
+    "test": "느린 직접 링크 대신 C 경유 선택",
+    "result": "PASS"
+  },
+  {
+    "test": "A-B 끊김 모사 시 C 경유 데이터 전달, 브로커 미사용",
+    "result": "PASS"
+  },
+  {
+    "test": "모의 RTC 링크 종료 후 C 경유 시그널링으로 재연결",
+    "result": "PASS"
+  },
+  {
+    "test": "다중 경로 동시 전송 시 수신 처리 한 번",
+    "result": "PASS"
+  },
+  {
+    "test": "임의 외부 수신자 및 순환 경로 거부",
+    "result": "PASS"
+  },
+  {
+    "test": "P2P 경로 전부 단절 시 MQTT 대체 통신 및 복구",
+    "result": "PASS"
+  },
+  {
+    "test": "게임 종료 및 대기실 브로커 재연결",
+    "result": "PASS"
+  }
+]

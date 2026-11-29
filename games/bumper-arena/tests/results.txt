@@ -1,0 +1,10 @@
+PASS shrink schedule boundaries, smooth midpoint, floor
+PASS three completed turns trigger escape, not earlier
+PASS straight pursuit does not trigger orbit escape
+PASS chain preserves exact collision sequence
+PASS chain labels and red only dead
+PASS AI-only surprise happens, never when humans survive
+PASS right feed only bounded, center banner expanded, shared action row
+PASS host end button allowed regardless of living humans
+PASS departure dust, suicide event, no duplicate death
+9 tests passed

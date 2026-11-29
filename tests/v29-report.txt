@@ -1,0 +1,23 @@
+ARCADE v2.9 verification
+
+PASS: changed inline JavaScript and shared scripts syntax (node --check)
+PASS: ChronoMesh unit 22/22, integration 13/13, adapter 14/14, v04 11/11
+PASS: Bumper Arena regression 9/9 (total existing 69/69)
+PASS: isolated Chromium DOM UI with original information HTML embedded as srcdoc:
+ - first home modal, security tabs, nested P2P and IP detail pages, dismiss
+ - manual information button
+ - home seen flag suppresses later automatic opening
+ - online modal closing without opt-out does not persist opt-out
+ - online opt-out persists across simulated page initialization
+ - 7 back cases: missing, 0, 1, repeated 1, external URL, javascript URL, 01
+ - fixed relative home destination
+
+LIMITATIONS:
+ - Full page navigation failed with ERR_BLOCKED_BY_ADMINISTRATOR. Isolated test
+   substitutes srcdoc, in-memory localStorage, and synthetic navigation target.
+   Real website and mobile integration are not verified.
+ - CDN and npm downloads unavailable in build environment. The two actual vendor
+   files are not bundled. Run install-libraries.cmd before deployment, or download
+   the exact pinned source files listed in shared/lib/README.txt manually.
+   Windows installer not run in this environment. There is no runtime CDN fallback.
+ - CSP intentionally omitted at user request.

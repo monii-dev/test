@@ -1,0 +1,3 @@
+import {Mesh} from '../mesh.mjs';import {Simulation} from '../physics.mjs';
+class LocalBus {async connect(topic,cb){this.channel=new BroadcastChannel(topic);this.channel.onmessage=e=>cb(e.data);this.ready=true;}send(s){if(!this.ready)return false;this.channel.postMessage(s);return true;}close(){this.ready=false;this.channel?.close();}}
+window.mk=()=>{const m=new Mesh({transport:()=>new LocalBus(),rtc:()=>new RTCPeerConnection({iceServers:[]})});m.events=[];for(const e of ['admission','admitted','start','data','log','rejected'])m.addEventListener(e,x=>m.events.push([e,x.detail]));return m;};window.mesh=window.mk();window.Simulation=Simulation;window.ready=true;

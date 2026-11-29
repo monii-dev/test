@@ -1,0 +1,127 @@
+{
+  "menu": {
+    "file": "shared/audio/bgm/ocean-menu.mp3",
+    "sha256": "3357524c46a95c0efeffa97e709bf7f218b2eb557f279fe49a6312c011236515",
+    "bytes": 1451708
+  },
+  "original": {
+    "file": "shared/audio/bgm/ocean-original.mp3",
+    "sha256": "e408440d7a871c025bb0c9bbd45421484d0d3983ab6ec530f5914c0ed3472e23",
+    "bytes": 1847004
+  },
+  "dark": {
+    "file": "shared/audio/bgm/ocean-dark.mp3",
+    "sha256": "7a41b3b69ec109dda47d202398ddd17f6673a2f3eb7ed03d268569a7a2d054ba",
+    "bytes": 1643168
+  },
+  "dance": {
+    "file": "shared/audio/bgm/ocean-dance.mp3",
+    "sha256": "a613a7e658e0ad39b3d4422205fc1051f32af9940d1bfd91fd2ef577cf19e28c",
+    "bytes": 789212
+  },
+  "hypocrisy": {
+    "file": "shared/audio/bgm/ocean-hypocrisy.mp3",
+    "sha256": "dce4666ae719156c902dfe6c5de106f8f14a8534dee3124581b7f2ae1def5b85",
+    "bytes": 4919783
+  },
+  "roarRaw": {
+    "file": "shared/audio/sfx/ocean-roarRaw.wav",
+    "sha256": "38c4e6c87f9a8217a18f45f8deadff03133f9f32bc8d3d7752bb51fb918f402c",
+    "bytes": 357198
+  },
+  "pop0": {
+    "file": "shared/audio/sfx/ocean-pop0.mp3",
+    "sha256": "958db4383b77e65b0962e00825190620209d4ac2ad1da91fe3432027e38defcc",
+    "bytes": 52224
+  },
+  "pop1": {
+    "file": "shared/audio/sfx/ocean-pop1.mp3",
+    "sha256": "bb2b4b4514f3f5793a3fa04a8552812f2564f98c99da7a2b1e4d168c184dad28",
+    "bytes": 33792
+  },
+  "pop2": {
+    "file": "shared/audio/sfx/ocean-pop2.mp3",
+    "sha256": "6ee902eec6e3a6b0a9b117f3da32e170c7c8b8c961c61c76358341696aaec7c4",
+    "bytes": 62976
+  },
+  "pop3": {
+    "file": "shared/audio/sfx/ocean-pop3.mp3",
+    "sha256": "bb343a49535045ee3350f30fe01848ce8f933b1394710a71069c96435116af54",
+    "bytes": 23040
+  },
+  "gun": {
+    "file": "shared/audio/sfx/ocean-gun.mp3",
+    "sha256": "70c1038ba1e249cae944a030480c341b0c788328cfebe1ec91832ff15270a733",
+    "bytes": 119040
+  },
+  "eat": {
+    "file": "shared/audio/sfx/ocean-eat.mp3",
+    "sha256": "24aca4509bc0a267333a6929f6aa6a98898e42b1282a907cfc5cf3d1092904c4",
+    "bytes": 19853
+  },
+  "bumper.menuMusic": {
+    "file": "shared/audio/bgm/ocean-menu.mp3",
+    "sha256": "3357524c46a95c0efeffa97e709bf7f218b2eb557f279fe49a6312c011236515",
+    "bytes": 1451708
+  },
+  "bumper.battleMusic": {
+    "file": "shared/audio/bgm/bumper-battleMusic.mp3",
+    "sha256": "30b7ddf878dd32d80406fa5c393ba568efc2f6becd7128ac3d3695a782214d21",
+    "bytes": 4600058
+  },
+  "bumper.countVoice": {
+    "file": "shared/audio/sfx/bumper-countVoice.mp3",
+    "sha256": "a2da4ec80031d8b620a1e72fc5f28df4cd1f4780d4c8e4a3d9880477c6775eb2",
+    "bytes": 86880
+  },
+  "bumper.whistle": {
+    "file": "shared/audio/sfx/bumper-whistle.mp3",
+    "sha256": "b6baa84f88cc758dcc5b6f6ab3233fd5c5c8372a904734978d323130cfdc113e",
+    "bytes": 29257
+  },
+  "bumper.wow": {
+    "file": "shared/audio/sfx/bumper-wow.mp3",
+    "sha256": "eb2898e069d23bf0a12742410876e0642da2733db07c4d72376a40d73f9099cf",
+    "bytes": 64365
+  },
+  "bumper.lose": {
+    "file": "shared/audio/sfx/bumper-lose.mp3",
+    "sha256": "365997e137f8634db47ac786025493894b5c4cc62bfdef8803d3090420e3a75a",
+    "bytes": 211487
+  },
+  "bumper.double": {
+    "file": "shared/audio/sfx/bumper-double.mp3",
+    "sha256": "33bdba7e2ba07cf1e0fc17035a6be1963f99274517d1392920cef2424e709eaf",
+    "bytes": 10492
+  },
+  "bumper.triple": {
+    "file": "shared/audio/sfx/bumper-triple.mp3",
+    "sha256": "aad00d844eade86c5bdd904375efed796bc598ed74779796f44510fae556a7d5",
+    "bytes": 11954
+  },
+  "bumper.quad": {
+    "file": "shared/audio/sfx/bumper-quad.mp3",
+    "sha256": "ae5889176dc3635f922be5acd60bff07272fdd3c4b6191bfbd39548eeaac13fe",
+    "bytes": 11745
+  },
+  "bumper.rampage": {
+    "file": "shared/audio/sfx/bumper-rampage.mp3",
+    "sha256": "e273826c700b62f602a6235210241f5edde052cca05e5c3e4f173a82ba7e806c",
+    "bytes": 9656
+  },
+  "bumper.die1": {
+    "file": "shared/audio/sfx/bumper-die1.mp3",
+    "sha256": "5ab1fdbc4f74f7e54fd178a2951881ed194154535c5e1659d3347da25e83932d",
+    "bytes": 63744
+  },
+  "bumper.killSound": {
+    "file": "shared/audio/sfx/bumper-killSound.mp3",
+    "sha256": "35b8ea34d322264f55f99a9795401ebdb7767bc0e6a88ae284b96fed4a10d6eb",
+    "bytes": 65201
+  },
+  "bumper.boost": {
+    "file": "shared/audio/sfx/bumper-boost.mp3",
+    "sha256": "28e90486cc2cdc78e17a14e3ecd392c84cc957614a6a0f8cdae0ab16f5595308",
+    "bytes": 36000
+  }
+}
